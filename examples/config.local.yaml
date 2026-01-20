@@ -1,0 +1,24 @@
+data:
+  documents_json: examples/documents.json
+  queries_json: examples/queries.json
+
+chunking:
+  strategy: sentence_window
+  args:
+    sentences_per_chunk: 4
+    overlap_sentences: 1
+
+embeddings:
+  provider: tfidf
+  args:
+    max_features: 5000
+
+retrieval:
+  hybrid: true
+  top_k: 10
+
+rerank:
+  provider: simple_overlap
+  top_k: 5
+
+output_dir: out

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-precision-toolkit"
+version = "0.1.0"
+description = "RAG optimization toolkit: chunking, hybrid search, reranking, and evaluation metrics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name="Raja Ramesh Chindu"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["rag_precision_toolkit*"]

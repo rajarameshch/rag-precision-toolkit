@@ -1,0 +1,18 @@
+[
+  {
+    "doc_id": "d1",
+    "text": "AWS AgentCore Runtime helps run agents with governance, isolation, and observability. It supports deploying agent packages and controlling permissions."
+  },
+  {
+    "doc_id": "d2",
+    "text": "Hybrid search combines lexical retrieval like BM25 with vector similarity to improve recall, especially for short queries and rare terms."
+  },
+  {
+    "doc_id": "d3",
+    "text": "Chunking strategies matter: fixed-size chunks, sentence windows, and heading-aware splitting affect both recall and latency."
+  },
+  {
+    "doc_id": "d4",
+    "text": "Reranking improves precision by reordering candidate passages using a cross-encoder, a lightweight scorer, or an LLM-based evaluator."
+  }
+]

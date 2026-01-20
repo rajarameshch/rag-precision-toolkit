@@ -1,0 +1,14 @@
+[
+  {
+    "qid": "q1",
+    "text": "What is hybrid search in RAG?"
+  },
+  {
+    "qid": "q2",
+    "text": "Why does chunking affect retrieval?"
+  },
+  {
+    "qid": "q3",
+    "text": "How does reranking improve precision?"
+  }
+]
